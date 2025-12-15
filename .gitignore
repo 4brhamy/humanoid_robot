@@ -1,0 +1,16 @@
+# Python temporary files
+__pycache__/
+*.py[cod]
+
+# ROS 2 build artifacts
+build/
+install/
+log/
+
+# YOLO / Large AI Models (GitHub rejects files >100MB)
+*.pt
+*.onnx
+*.weights
+
+# IDE settings
+.vscode/
